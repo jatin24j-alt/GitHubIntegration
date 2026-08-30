@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_ihub_integration_instance">
+    <sn_ihub_integration_instance action="DELETE">
+        <description>Github Integration</description>
+        <integration_table>sys_data_source</integration_table>
+        <integration_type>data_import</integration_type>
+        <internal_name/>
+        <name>Githun</name>
+        <record_id>b036085583cb0f10a0eebfc6feaad32c</record_id>
+        <sys_class_name>sn_ihub_integration_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-30 14:00:09</sys_created_on>
+        <sys_id>f436085583cb0f10a0eebfc6feaad329</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Githun</sys_name>
+        <sys_package display_value="GitHub Integration" source="x_2063864_github_0">0622845d838b0f10a0eebfc6feaad3c9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GitHub Integration">0622845d838b0f10a0eebfc6feaad3c9</sys_scope>
+        <sys_update_name>sn_ihub_integration_instance_f436085583cb0f10a0eebfc6feaad329</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-30 14:00:09</sys_updated_on>
+    </sn_ihub_integration_instance>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="GitHub Integration">0622845d838b0f10a0eebfc6feaad3c9</application>
+        <file_path/>
+        <instance_id>d0120adeebbbc294e483f459bad0cd2e</instance_id>
+        <instance_name>dev285983</instance_name>
+        <name>sn_ihub_integration_instance_f436085583cb0f10a0eebfc6feaad329</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_ihub_integration_instance"><sn_ihub_integration_instance action="INSERT_OR_UPDATE"><description>Github Integration</description><integration_table>sys_data_source</integration_table><integration_type>data_import</integration_type><internal_name/><name>Githun</name><record_id>b036085583cb0f10a0eebfc6feaad32c</record_id><sys_class_name>sn_ihub_integration_instance</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-30 14:00:09</sys_created_on><sys_id>f436085583cb0f10a0eebfc6feaad329</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Githun</sys_name><sys_package display_value="GitHub Integration" source="x_2063864_github_0">0622845d838b0f10a0eebfc6feaad3c9</sys_package><sys_policy/><sys_scope display_value="GitHub Integration">0622845d838b0f10a0eebfc6feaad3c9</sys_scope><sys_update_name>sn_ihub_integration_instance_f436085583cb0f10a0eebfc6feaad329</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-30 14:00:09</sys_updated_on></sn_ihub_integration_instance></record_update>]]></payload>
+        <payload_hash>-2038069766</payload_hash>
+        <record_name>Githun</record_name>
+        <reverted_from/>
+        <source>ce22845d838b0f10a0eebfc6feaad3f3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-30 14:00:09</sys_created_on>
+        <sys_id>8536085583cb0f10a0eebfc6feaad34c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a052f875f80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-30 14:00:09</sys_updated_on>
+        <type>Data import</type>
+        <update_guid>4536085506cb0f1085b73cc97da4c84b</update_guid>
+        <update_guid_history>4536085506cb0f1085b73cc97da4c84b:-2038069766</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Githun">ac664c5583cb0f10a0eebfc6feaad34e</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-30 14:00:57</sys_created_on>
+        <sys_db_object display_value="" name="sn_ihub_integration_instance">sn_ihub_integration_instance</sys_db_object>
+        <sys_id>267039ceab1d477c8395d6498cc3a9c1</sys_id>
+        <sys_metadata>f436085583cb0f10a0eebfc6feaad329</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Githun</sys_name>
+        <sys_package display_value="GitHub Integration" source="x_2063864_github_0">0622845d838b0f10a0eebfc6feaad3c9</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="GitHub Integration">0622845d838b0f10a0eebfc6feaad3c9</sys_scope>
+        <sys_scope_delete display_value="">78bfb13dc1e04ee0923d1419107fe489</sys_scope_delete>
+        <sys_update_name>sn_ihub_integration_instance_f436085583cb0f10a0eebfc6feaad329</sys_update_name>
+        <sys_update_version display_value="sn_ihub_integration_instance_f436085583cb0f10a0eebfc6feaad329">8536085583cb0f10a0eebfc6feaad34c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-30 14:00:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
